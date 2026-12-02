@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tish Yogurt — Small-Batch Artisanal Yogurt</title>
+    <meta
+      name="description"
+      content="Three bottles, three distinct profiles. Small-batch artisanal drinkable yogurt crafted slowly with whole pasture milk, live cultures, and real ingredients."
+    />
+    <meta property="og:title" content="Tish Yogurt — Small-Batch Artisanal Yogurt" />
+    <meta
+      property="og:description"
+      content="Three bottles, three distinct profiles. Small-batch artisanal drinkable yogurt crafted slowly with whole pasture milk, live cultures, and real ingredients."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lemon&family=Lemonada:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var targets = [window, window.Window && window.Window.prototype];
+          for (var i = 0; i < targets.length; i++) {
+            var target = targets[i];
+            if (!target) continue;
+            var desc = Object.getOwnPropertyDescriptor(target, 'fetch');
+            if (desc && desc.configurable && desc.get && !desc.set) {
+              Object.defineProperty(target, 'fetch', {
+                get: desc.get,
+                set: function () {},
+                configurable: true,
+                enumerable: desc.enumerable,
+              });
+            }
+          }
+        } catch (e) {}
+        window.addEventListener(
+          'error',
+          function (event) {
+            if (event && event.filename && event.filename.indexOf('chrome-extension://') === 0) {
+              event.stopImmediatePropagation();
+              event.preventDefault();
+            }
+          },
+          true
+        );
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
